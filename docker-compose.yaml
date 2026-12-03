@@ -3,6 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    container_name: app
     ports:
       - "3000:3000"
     env_file:
@@ -14,5 +15,6 @@ services:
     build:
       context: ./socket-server
       dockerfile: Dockerfile
+    container_name: socket-server
     ports:
       - "3001:3001"

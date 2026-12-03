@@ -17,6 +17,7 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
 ENV DATABASE_URL="postgresql://user:password@localhost:5432/devboard"
+ENV RESEND_API_KEY="re_placeholder_key_for_build"
 
 RUN npm run db:generate
 RUN npm run build

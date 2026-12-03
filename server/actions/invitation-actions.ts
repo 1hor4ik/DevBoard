@@ -13,7 +13,9 @@ import { getSession } from "@/lib/auth-server";
 
 type Role = "ADMIN" | "MEMBER";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resend = new Resend(
+  process.env.RESEND_API_KEY || "re_placeholder_key_for_build",
+);
 
 export async function createInvitation({
   email,
