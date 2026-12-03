@@ -123,6 +123,6 @@ io.on("connection", (socket) => {
   }
 });
 
-httpServer.listen(3001, () => {
+httpServer.listen(3001, "0.0.0.0", () => {
   console.log("Socket server running on port 3001");
 });
